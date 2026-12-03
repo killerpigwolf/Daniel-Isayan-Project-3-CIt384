@@ -4,7 +4,7 @@ A Primeape-themed pet game for the CIT384 project. Feed and train Primeape to
 become the best Pokémon there ever was. Give it a nickname and listen to its
 cry.
 
-[Primeape Pokepal website (index.html)](./index.html)
+[Play Primeape Pokepal](https://primeape-pokepal-killerpigwolf.fruitfulgrain128.chatgpt.site/)
 
 ## Controls
 
