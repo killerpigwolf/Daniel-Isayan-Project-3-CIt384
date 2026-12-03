@@ -4,18 +4,6 @@ A Primeape-themed pet game for the CIT384 project. Feed and train Primeape to
 become the best Pokémon there ever was. Give it a nickname and listen to its
 cry.
 
-## Run the project
-
-Serve this folder over HTTP so Chrome can show a real 404 for the missing image.
-In VS Code, open this folder and use **Open with Live Server** on `index.html`
-if the Live Server extension is installed. If you have Python, you can instead
-run `py -m http.server 8000` in this folder and visit `http://localhost:8000/`.
-The page needs internet access to load jQuery.
-
-In Chrome, press **Ctrl+Shift+J** and open **Project 3 DevTools practice**
-below the pet dashboard. The [PDF](assets/Project-3-DevTools.pdf)
-explains the controls and lists the evidence to capture.
-
 ## Controls
 
 - **Treat** increases happiness and weight.
